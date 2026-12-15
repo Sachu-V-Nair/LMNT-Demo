@@ -16,16 +16,16 @@ export default defineConfig({
     dedupe: ["react", "react-dom", "react-router-dom"],
   },
   server: {
-    host: "0.0.0.0",
-    port: 5174,
+    host: "localhost",
+    port: 5170,
     strictPort: true,
     proxy: {
       "/api": {
-        target: "http://localhost:8080",
+        target: "http://localhost:8079",
         changeOrigin: true,
       },
       "/chat-websocket": {
-        target: "http://localhost:8080",
+        target: "http://localhost:8079",
         changeOrigin: true,
         ws: true,
       },

@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="7 6 52 52" fill="none">
     <style>
+        .solid, .soft, .dim, .outline { stroke: #18181b; }
+        .solid, .soft, .dim { fill: #52525b; }
+        .highlight { fill: #ffffff; opacity: 0.3; }
+
         @media (prefers-color-scheme: dark) {
         .solid,
         .soft,
